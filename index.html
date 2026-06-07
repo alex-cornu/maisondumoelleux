@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Maison du Moelleux — Pâtisseries Artisanales · Saint‑Malo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="header-inner">
+      <!-- LOGO SVG -->
+      <a href="#" class="logo">
+        <svg class="logo-svg" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Moule à gâteau -->
+          <rect x="6" y="22" width="40" height="22" rx="6" fill="#C47C2B"/>
+          <!-- Cœur coulant / chocolat qui déborde -->
+          <path d="M26 22 C26 22 18 16 18 10 C18 6 22 4 26 8 C30 4 34 6 34 10 C34 16 26 22 26 22Z" fill="#3E1F00"/>
+          <!-- Vapeur / chaleur -->
+          <path d="M18 20 Q16 17 18 14" stroke="#E8A84E" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <path d="M26 19 Q24 16 26 13" stroke="#E8A84E" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <path d="M34 20 Q32 17 34 14" stroke="#E8A84E" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <!-- Reflet brillant sur le moule -->
+          <ellipse cx="14" cy="30" rx="3" ry="2" fill="#E8A84E" opacity="0.4"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-main">La Maison du Moelleux</span>
+          <span class="logo-sub">Saint‑Malo · Artisanal</span>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#produits">Nos Gâteaux</a>
+        <a href="#boites">Boîtes & Lots</a>
+        <a href="#abonnement">Abonnement</a>
+        <a href="#livraison">Livraison</a>
+      </nav>
+
+      <button class="cart-btn" id="cartBtn" onclick="toggleCart()">
+        <span>🛒</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">🏠 Fait maison à Saint‑Malo depuis 2023</span>
+      <h2>L'Art du<br /><em>Moelleux</em><br />Artisanal</h2>
+      <p>Des pâtisseries préparées avec passion, sans conservateur. Chaque bouchée raconte une histoire de chocolat, de beurre et de savoir‑faire breton.</p>
+      <div class="hero-ctas">
+        <a href="#produits" class="btn-primary">Découvrir nos créations →</a>
+        <a href="#abonnement" class="btn-outline">🔔 S'abonner</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>100%</strong><span>Fait maison</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><strong>48h</strong><span>Fraîcheur garantie</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><strong>~15km</strong><span>Autour de St‑Malo</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80"
+          alt="Moelleux au chocolat fondant"
+          class="hero-img"
+        />
+        <div class="hero-img-badge">
+          <span class="badge-emoji">✨</span>
+          <div>
+            <strong>Fait ce matin</strong>
+            <small>Prêt à déguster</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUITS À L'UNITÉ ===== -->
+  <section id="produits" class="section produits-section">
+    <div class="section-header">
+      <span class="section-tag">Nos Créations</span>
+      <h2>À l'unité</h2>
+      <p>Chaque produit préparé à la commande, sans conservateur</p>
+    </div>
+    <div class="produits-grid" id="produitsGrid">
+      <!-- injecté par JS -->
+    </div>
+  </section>
+
+  <!-- ===== BOITES & LOTS ===== -->
+  <section id="boites" class="section boites-section">
+    <div class="section-header">
+      <span class="section-tag">Pour partager</span>
+      <h2>Boîtes & Lots</h2>
+      <p>Plus économique, idéal pour les familles, les bureaux ou les cadeaux</p>
+    </div>
+    <div class="boites-grid" id="boitesGrid">
+      <!-- injecté par JS -->
+    </div>
+  </section>
+
+  <!-- ===== ABONNEMENT ===== -->
+  <section id="abonnement" class="section abonnement-section">
+    <div class="abonnement-inner">
+      <div class="section-header light">
+        <span class="section-tag light">🔔 Nouveau</span>
+        <h2>La Box du Moelleux</h2>
+        <p>Recevez chaque semaine ou chaque mois une sélection surprise de nos meilleures créations. Pratique, régulier, toujours frais.</p>
+      </div>
+      <div class="abonnement-grid" id="abonnementGrid">
+        <!-- injecté par JS -->
+      </div>
+      <p class="abonnement-mention">📦 Livraison à domicile incluse · Résiliation sans frais · Pause possible à tout moment</p>
+    </div>
+  </section>
+
+  <!-- ===== LIVRAISON ===== -->
+  <section id="livraison" class="section livraison-section">
+    <div class="livraison-inner">
+      <div class="livraison-text">
+        <span class="section-tag">Logistique</span>
+        <h2>Retrait & Livraison</h2>
+        <p>Pour garantir une fraîcheur optimale, nous livrons uniquement autour de Saint‑Malo.</p>
+        <div class="options-list">
+          <div class="option-item">
+            <span class="option-icon">🏠</span>
+            <div>
+              <strong>Retrait gratuit</strong>
+              <p>À Saint‑Malo, créneau au choix</p>
+            </div>
+          </div>
+          <div class="option-item">
+            <span class="option-icon">🚗</span>
+            <div>
+              <strong>Livraison à domicile</strong>
+              <p>Rayon ~15 km autour de Saint‑Malo — 3 €</p>
+            </div>
+          </div>
+          <div class="option-item">
+            <span class="option-icon">📅</span>
+            <div>
+              <strong>Commande 48h avant</strong>
+              <p>Pour que tout soit prêt à temps</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="livraison-img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&q=80"
+          alt="Pâtisseries artisanales prêtes à livrer"
+          class="livraison-img"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-logo">
+      <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:36px;height:36px;">
+        <rect x="6" y="22" width="40" height="22" rx="6" fill="#C47C2B"/>
+        <path d="M26 22 C26 22 18 16 18 10 C18 6 22 4 26 8 C30 4 34 6 34 10 C34 16 26 22 26 22Z" fill="#3E1F00"/>
+        <path d="M18 20 Q16 17 18 14" stroke="#E8A84E" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <path d="M26 19 Q24 16 26 13" stroke="#E8A84E" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <path d="M34 20 Q32 17 34 14" stroke="#E8A84E" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      </svg>
+      <span>La Maison du Moelleux</span>
+    </div>
+    <p>Fait avec ❤️ en Bretagne · Saint‑Malo</p>
+    <p><a href="mailto:contact@maisondumoelleux.fr">contact@maisondumoelleux.fr</a></p>
+    <p class="footer-legal">© 2025 La Maison du Moelleux — Tous droits réservés</p>
+  </footer>
+
+  <!-- ===== PANIER DRAWER ===== -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>🛒 Mon Panier</h3>
+      <button onclick="toggleCart()" class="close-btn">✕</button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <p class="cart-empty">Votre panier est vide 🍪</p>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">Total : <strong id="cartTotal">0,00 €</strong></div>
+      <button class="btn-primary full" onclick="openCheckout()">Commander →</button>
+    </div>
+  </aside>
+
+  <!-- ===== MODALE CHECKOUT ===== -->
+  <div class="modal-overlay" id="checkoutOverlay">
+    <div class="modal" id="checkoutModal">
+      <div class="modal-header">
+        <h3>Finaliser ma commande</h3>
+        <button onclick="closeCheckout()" class="close-btn">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Prénom & Nom *</label>
+          <input type="text" id="clientNom" placeholder="Ex : Marie Dupont" />
+        </div>
+        <div class="form-group">
+          <label>Email *</label>
+          <input type="email" id="clientEmail" placeholder="votre@email.fr" />
+        </div>
+        <div class="form-group">
+          <label>Téléphone</label>
+          <input type="tel" id="clientTel" placeholder="06 XX XX XX XX" />
+        </div>
+        <div class="form-group">
+          <label>Mode de récupération *</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="mode" value="retrait" checked onchange="toggleAdresse()" />
+              Retrait gratuit à Saint‑Malo
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="mode" value="livraison" onchange="toggleAdresse()" />
+              Livraison à domicile (+3 €)
+            </label>
+          </div>
+        </div>
+        <div class="form-group" id="adresseGroup" style="display:none">
+          <label>Adresse de livraison *</label>
+          <input type="text" id="clientAdresse" placeholder="15 rue des Corsaires, 35400 ..." />
+        </div>
+        <div class="form-group">
+          <label>Date souhaitée *</label>
+          <input type="date" id="clientDate" />
+        </div>
+        <div class="form-group">
+          <label>Créneau horaire</label>
+          <select id="clientCreneau">
+            <option>Matin (9h – 12h)</option>
+            <option>Après-midi (14h – 18h)</option>
+            <option>Fin de journée (18h – 20h)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message / allergie</label>
+          <textarea id="clientMessage" rows="3" placeholder="Allergie aux noix, occasion spéciale..."></textarea>
+        </div>
+        <div class="recapitulatif" id="recapitulatif"></div>
+        <button class="btn-primary full" onclick="validerCommande()">✉️ Envoyer ma commande</button>
+        <p class="mention">Vous recevrez un email de récapitulatif. Confirmation manuelle sous 24h.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CONFIRMATION ===== -->
+  <div class="modal-overlay" id="confirmOverlay">
+    <div class="modal confirm-modal">
+      <div class="confirm-icon">🎉</div>
+      <h3>Commande envoyée !</h3>
+      <p>Merci <strong id="confirmNom"></strong> ! Vous allez recevoir un récapitulatif par email.<br/>Nous confirmerons votre commande dans les 24h.</p>
+      <button class="btn-primary" onclick="closeConfirm()">Super, merci !</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
